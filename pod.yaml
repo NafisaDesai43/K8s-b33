@@ -1,14 +1,11 @@
 apiVersion: v1
 kind: Pod
 metadata:
-  name: cipod
-  labels:
-    app: ci
-spec:
-  containers:
-  - name: nginx-container
-    image: nginx:latest
-    ports:
-      - name: nginx-port
-        containerPort: 80
+  name: nginx-pod
+  speec:
+    containers:
+      - name: ngiinx
+        image: nginx:latest
+        ports:
+          - conatinerPort: 80
   
